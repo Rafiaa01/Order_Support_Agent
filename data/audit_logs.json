@@ -1,0 +1,68 @@
+[
+    {
+        "audit_id": "bce58cd7-d92d-429b-b3bf-ed4b4e2f6dca",
+        "customer_id": "CUST-001",
+        "conversation_id": "f367e46e-6af2-485f-a5f8-82e58f9d7cfa",
+        "action": "return_requested",
+        "return_id": "754d6e24-1879-42a0-912c-82bbf3d85a16",
+        "order_id": "ORD-001",
+        "item_id": "ITEM-001",
+        "timestamp": "2026-12-10T15:32:20.671423+00:00"
+    },
+    {
+        "audit_id": "94a33f7a-a9ea-4182-ad28-0d603a1b6d0c",
+        "customer_id": "CUST-003",
+        "conversation_id": "72e15cd7-c729-4dc4-b7b5-c890e999a3f3",
+        "action": "return_requested",
+        "return_id": "3c3aa3c8-b8c4-45db-9488-b3bd513a13e0",
+        "order_id": "ORD-004",
+        "item_id": "ITEM-006",
+        "timestamp": "2026-12-10T15:36:34.137381+00:00"
+    },
+    {
+        "audit_id": "819502f0-cca7-4061-8c4a-9f6f7b0a8fb2",
+        "customer_id": "CUST-001",
+        "conversation_id": "2a49eecd-39da-439a-bf45-12a273310a38",
+        "action": "refund_processed",
+        "return_id": "754d6e24-1879-42a0-912c-82bbf3d85a16",
+        "order_id": "ORD-001",
+        "amount": "15000",
+        "timestamp": "2026-12-10T16:36:37.025123+00:00"
+    },
+    {
+        "audit_id": "d35fb53d-45dd-4299-a4ff-7295985d9dd3",
+        "customer_id": "CUST-003",
+        "conversation_id": "72e15cd7-c729-4dc4-b7b5-c890e999a3f3",
+        "action": "refund_approval_requested",
+        "return_id": "3c3aa3c8-b8c4-45db-9488-b3bd513a13e0",
+        "order_id": "ORD-004",
+        "amount": "25000",
+        "timestamp": "2026-12-10T16:42:17.703909+00:00"
+    },
+    {
+        "audit_id": "9e1b7fa0-ffe8-4111-9a2d-f5fb9d4367db",
+        "customer_id": "CUST-003",
+        "admin_id": "ADMIN-001",
+        "conversation_id": "72e15cd7-c729-4dc4-b7b5-c890e999a3f3",
+        "action": "refund_approved",
+        "approval_id": "adcc36a1-38f1-42e0-865e-df79d435945b",
+        "return_id": "3c3aa3c8-b8c4-45db-9488-b3bd513a13e0",
+        "order_id": "ORD-004",
+        "amount": "25000",
+        "reason": null,
+        "timestamp": "2026-12-10T17:08:58.089873+00:00"
+    },
+    {
+        "audit_id": "07c177d4-bcf2-4607-bb08-888f2cfdab1e",
+        "customer_id": "CUST-003",
+        "admin_id": "ADMIN-001",
+        "conversation_id": "72e15cd7-c729-4dc4-b7b5-c890e999a3f3",
+        "action": "refund_rejected",
+        "approval_id": "TEST-APPROVAL-REJECT-001",
+        "return_id": "TEST-RETURN-REJECT-001",
+        "order_id": "TEST-ORDER-REJECT-001",
+        "amount": "25000",
+        "reason": "Test rejection: supporting documentation is insufficient.",
+        "timestamp": "2026-12-10T17:28:20.486283+00:00"
+    }
+]

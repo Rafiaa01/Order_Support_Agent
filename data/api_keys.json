@@ -1,0 +1,17 @@
+[
+    {
+        "customer_id": "CUST-001",
+        "api_key": "cust_key_001",
+        "is_active": true
+    },
+    {
+        "customer_id": "CUST-002",
+        "api_key": "cust_key_002",
+        "is_active": true
+    },
+    {
+        "customer_id": "CUST-003",
+        "api_key": "cust_key_003",
+        "is_active": true
+    }
+]

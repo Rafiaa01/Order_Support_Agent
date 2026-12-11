@@ -1,0 +1,29 @@
+[
+    {
+        "approval_id": "adcc36a1-38f1-42e0-865e-df79d435945b",
+        "return_id": "3c3aa3c8-b8c4-45db-9488-b3bd513a13e0",
+        "order_id": "ORD-004",
+        "item_id": "ITEM-006",
+        "customer_id": "CUST-003",
+        "conversation_id": "72e15cd7-c729-4dc4-b7b5-c890e999a3f3",
+        "amount": "25000",
+        "status": "approved",
+        "created_at": "2026-12-10T16:42:17.636358+00:00",
+        "admin_id": "ADMIN-001",
+        "reviewed_at": "2026-12-10T17:08:57.928738+00:00"
+    },
+    {
+        "approval_id": "TEST-APPROVAL-REJECT-001",
+        "return_id": "TEST-RETURN-REJECT-001",
+        "order_id": "TEST-ORDER-REJECT-001",
+        "item_id": "TEST-ITEM-REJECT-001",
+        "customer_id": "CUST-003",
+        "conversation_id": "72e15cd7-c729-4dc4-b7b5-c890e999a3f3",
+        "amount": "25000",
+        "status": "rejected",
+        "created_at": "2026-12-10T17:25:40.579379+00:00",
+        "admin_id": "ADMIN-001",
+        "reason": "Test rejection: supporting documentation is insufficient.",
+        "reviewed_at": "2026-12-10T17:28:20.315526+00:00"
+    }
+]

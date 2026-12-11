@@ -1,0 +1,86 @@
+[
+    {
+        "order_id": "ORD-001",
+        "customer_id": "CUST-001",
+        "order_status": "delivered",
+        "created_at": "2026-11-30T10:00:00Z",
+        "delivered_at": "2026-12-03T10:00:00Z",
+        "items": [
+            {
+                "item_id": "ITEM-001",
+                "product_name": "Wireless Headphones",
+                "quantity": 1,
+                "price": 15000,
+                "is_final_sale": false,
+                "refund_status": "refunded"
+            },
+            {
+                "item_id": "ITEM-002",
+                "product_name": "Laptop Stand",
+                "quantity": 1,
+                "price": 5000,
+                "is_final_sale": false,
+                "refund_status": "none"
+            }
+        ]
+    },
+    {
+        "order_id": "ORD-002",
+        "customer_id": "CUST-001",
+        "order_status": "shipped",
+        "created_at": "2026-12-05T10:00:00Z",
+        "delivered_at": null,
+        "items": [
+            {
+                "item_id": "ITEM-003",
+                "product_name": "Mechanical Keyboard",
+                "quantity": 1,
+                "price": 18000,
+                "is_final_sale": false,
+                "refund_status": "none"
+            }
+        ]
+    },
+    {
+        "order_id": "ORD-003",
+        "customer_id": "CUST-002",
+        "order_status": "delivered",
+        "created_at": "2026-11-01T10:00:00Z",
+        "delivered_at": "2026-11-05T10:00:00Z",
+        "items": [
+            {
+                "item_id": "ITEM-004",
+                "product_name": "Gaming Mouse",
+                "quantity": 1,
+                "price": 8000,
+                "is_final_sale": false,
+                "refund_status": "none"
+            },
+            {
+                "item_id": "ITEM-005",
+                "product_name": "Clearance Keyboard",
+                "quantity": 1,
+                "price": 12000,
+                "is_final_sale": true,
+                "refund_status": "none"
+            }
+        ]
+    },
+    {
+        "order_id": "ORD-004",
+        "customer_id": "CUST-003",
+        "order_status": "delivered",
+        "created_at": "2026-11-25T10:00:00Z",
+        "delivered_at": "2026-12-01T10:00:00Z",
+        "items": [
+            {
+                "item_id": "ITEM-006",
+                "product_name": "Smart Monitor",
+                "quantity": 1,
+                "price": 25000,
+                "is_final_sale": false,
+                "refund_status": "refunded"
+            }
+        ]
+    }
+]

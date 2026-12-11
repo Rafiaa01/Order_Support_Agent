@@ -1,0 +1,122 @@
+[
+    {
+        "session_id": "2a49eecd-39da-439a-bf45-12a273310a38",
+        "customer_id": "CUST-001",
+        "title": "New Conversation",
+        "created_at": "2026-12-10T07:38:59.677270Z",
+        "updated_at": "2026-12-10T07:38:59.677275Z",
+        "is_active": true
+    },
+    {
+        "session_id": "37cac5ea-1dd7-4ba0-8e47-1ef3637ac349",
+        "customer_id": "CUST-001",
+        "title": "New Conversation",
+        "created_at": "2026-12-10T08:07:28.854149Z",
+        "updated_at": "2026-12-10T08:07:28.854161Z",
+        "is_active": true
+    },
+    {
+        "session_id": "6cff6744-a065-4c1a-b2f0-c3bddae0505f",
+        "customer_id": "CUST-001",
+        "title": "New Conversation",
+        "created_at": "2026-12-10T08:09:46.047549Z",
+        "updated_at": "2026-12-10T08:09:46.047578Z",
+        "is_active": true
+    },
+    {
+        "session_id": "f367e46e-6af2-485f-a5f8-82e58f9d7cfa",
+        "customer_id": "CUST-001",
+        "title": "New Conversation",
+        "created_at": "2026-12-10T11:26:52.578574Z",
+        "updated_at": "2026-12-10T15:52:57.871018+00:00",
+        "is_active": false
+    },
+    {
+        "session_id": "2e161a09-3bc1-41ec-9258-33dc9410dad1",
+        "customer_id": "CUST-003",
+        "title": "New Conversation",
+        "created_at": "2026-12-10T15:33:44.660440Z",
+        "updated_at": "2026-12-10T15:33:44.660451Z",
+        "is_active": true
+    },
+    {
+        "session_id": "72e15cd7-c729-4dc4-b7b5-c890e999a3f3",
+        "customer_id": "CUST-003",
+        "title": "New Conversation",
+        "created_at": "2026-12-10T15:35:43.103793Z",
+        "updated_at": "2026-12-10T15:35:43.103801Z",
+        "is_active": true
+    },
+    {
+        "session_id": "6afe0f2f-f731-415f-bdb2-17cdb18f48a6",
+        "customer_id": "CUST-002",
+        "title": "New Conversation",
+        "created_at": "2026-12-10T15:37:48.678343Z",
+        "updated_at": "2026-12-10T15:37:48.678349Z",
+        "is_active": true
+    },
+    {
+        "session_id": "0ea2e4ab-54c2-48c1-93ac-082b063a9741",
+        "customer_id": "CUST-001",
+        "title": "New Conversation",
+        "created_at": "2026-12-10T15:54:07.520824Z",
+        "updated_at": "2026-12-10T15:54:07.520834Z",
+        "is_active": true
+    },
+    {
+        "session_id": "79cfd5e1-7c26-4f6a-b2aa-0060472993f3",
+        "customer_id": "CUST-001",
+        "title": "New Conversation",
+        "created_at": "2026-12-10T15:54:07.972393Z",
+        "updated_at": "2026-12-10T15:54:56.178278+00:00",
+        "is_active": false
+    },
+    {
+        "session_id": "72a99513-d89e-4733-85dc-e24c7ec2e95a",
+        "customer_id": "CUST-003",
+        "title": "New Conversation",
+        "created_at": "2026-12-10T15:54:39.515909Z",
+        "updated_at": "2026-12-10T15:54:39.515918Z",
+        "is_active": true
+    },
+    {
+        "session_id": "ee66d623-5f2c-4abd-86d6-170e2afc13a0",
+        "customer_id": "CUST-001",
+        "title": "New Conversation",
+        "created_at": "2026-12-10T15:54:44.522720Z",
+        "updated_at": "2026-12-10T15:54:44.522730Z",
+        "is_active": true
+    },
+    {
+        "session_id": "ff352cec-c144-4e10-a006-e31dc57ee75c",
+        "customer_id": "CUST-001",
+        "title": "New Conversation",
+        "created_at": "2026-12-10T15:54:44.890600Z",
+        "updated_at": "2026-12-10T15:55:26.036828+00:00",
+        "is_active": false
+    },
+    {
+        "session_id": "0e0e3cf9-d90a-45cd-b2cd-c3b4bfe2d613",
+        "customer_id": "CUST-002",
+        "title": "New Conversation",
+        "created_at": "2026-12-10T15:54:53.387737Z",
+        "updated_at": "2026-12-10T15:54:53.387755Z",
+        "is_active": true
+    },
+    {
+        "session_id": "f3a84599-e2fa-445d-9f4b-996bb0fe5b4d",
+        "customer_id": "CUST-003",
+        "title": "New Conversation",
+        "created_at": "2026-12-10T15:55:12.661470Z",
+        "updated_at": "2026-12-10T15:55:12.661477Z",
+        "is_active": true
+    },
+    {
+        "session_id": "3b65b901-5259-4596-9e97-e24c6ab857b4",
+        "customer_id": "CUST-002",
+        "title": "New Conversation",
+        "created_at": "2026-12-10T15:55:23.251012Z",
+        "updated_at": "2026-12-10T15:55:23.251020Z",
+        "is_active": true
+    }
+]

@@ -1,0 +1,20 @@
+[
+    {
+        "customer_id": "CUST-001",
+        "name": "Ali Khan",
+        "email": "ali@example.com",
+        "status": "active"
+    },
+    {
+        "customer_id": "CUST-002",
+        "name": "Sara Ahmed",
+        "email": "sara@example.com",
+        "status": "active"
+    },
+    {
+        "customer_id": "CUST-003",
+        "name": "Usman Malik",
+        "email": "usman@example.com",
+        "status": "active"
+    }
+]
